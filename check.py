@@ -148,6 +148,7 @@ def main() -> None:
                 STATE_FILE.write_text(current_state, encoding="utf-8")
                 print("Уведомление отправлено.")
             elif not has_digits:
+                send_telegram("Тест: мониторинг работает")
                 print("Баллов пока нет.")
             else:
                 print("Новых изменений нет.")
