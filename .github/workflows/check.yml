@@ -18,7 +18,9 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install beautifulsoup4
+      - run: pip install beautifulsoup4 playwright
+
+      - run: playwright install --with-deps chromium
 
       - name: Run check
         env:
